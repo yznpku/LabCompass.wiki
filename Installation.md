@@ -13,3 +13,5 @@ After a few moments you will be greeted by this window:
 [[/uploads/installation-1.png | width = 211px]]
 
 Congratulations! Before we move on, you can drag the text "LabCompass" to move the overlay to a comfortable place on your screen.
+
+The next thing we're going to do is to [import a map](Import-a-Map-from-POELab).
