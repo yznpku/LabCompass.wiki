@@ -17,3 +17,5 @@ Of course you can star more rooms if you like, which usually results in a longer
 [[/uploads/planner-4.png]]
 
 Note: You *can* adjust the stars while you are inside the lab. The planned path will update dynamically. However, any changes made during a lab session will apply to that session only. If you want to plan a route that persists through multiple runs, do it before you enter the lab.
+
+With our planned route set up, we'll learn how to efficiently run the lab [following the instructions](Follow-the-Instructions).
