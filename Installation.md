@@ -10,6 +10,6 @@ LabCompass currently distributes as a standalone package. Follow these steps to 
 
 After a few moments you will be greeted by this window:
 
-[[/uploads/installation-1.png]]
+[[/uploads/installation-1.png | width = 211px]]
 
 Congratulations! Before we move on, you can drag the text "LabCompass" to move the overlay to a comfortable place on your screen.
