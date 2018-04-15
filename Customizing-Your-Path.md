@@ -10,7 +10,7 @@ Notice the star that appears besides room 3 and the path is now going through ro
 
 [[/uploads/planner-3.png]]
 
-Voila! The planner calculates a new shortest path, but including all starred rooms this time.
+Voila! The planner calculates a new shortest path, but including the starred room 3 this time.
 
 Of course you can star more rooms if you like, which usually results in a longer path. For example if you want to do a full run, you'll be likely to end up with this setup:
 
