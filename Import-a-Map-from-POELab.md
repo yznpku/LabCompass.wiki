@@ -1,3 +1,5 @@
+**Important: make sure you have a map loaded before you OPEN the door of a lab!**
+
 LabCompass does nothing on its own without a map loaded. Luckily, [POELab](https://www.poelab.com) does all the hard work and publishes the maps every day after lab resets. It's recommended to bookmark that site for easy access.
 
 Alternatively, click the little arrow to the right of the compass overlay to open the planner window:
