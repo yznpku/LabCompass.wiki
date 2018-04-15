@@ -26,4 +26,4 @@ Choose the file you just downloaded. The map is now loaded into LabCompass for y
 
 [[/uploads/import-7.png]]
 
-Note that the shortest path is automatically calculated for you. You can now hop straight into the lab if this is your desired path. Otherwise, see the next page on how you can adjust this path.
+Note that the shortest path is automatically calculated for you. You can now hop straight into the lab if this is your desired path. Otherwise, let's move on to [customize the path](Customizing-Your-Path).
