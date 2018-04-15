@@ -7,3 +7,9 @@ LabCompass currently distributes as a standalone package. Follow these steps to 
 1. Extract the downloaded package
 
 1. Run executable `LabCompass.exe`
+
+After a few moments you will be greeted by this window:
+
+[[/uploads/installation-1.png]]
+
+Congratulations! Before we move on, you can drag the text "LabCompass" to move the overlay to a comfortable place on your screen.
